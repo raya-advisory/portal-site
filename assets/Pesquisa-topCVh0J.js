@@ -1,0 +1,1 @@
+import{u as r,j as s}from"./index-25_xB52J.js";import{P as a}from"./PainelPesquisa-Y179t_CK.js";import"./GerenciarLinks-CUnuTQRV.js";import"./admin-D-e6VIkI.js";import"./useDash-DTdc_Akc.js";function n(){const e=r().perfil.empresa_id;return s.jsxs(s.Fragment,{children:[s.jsx("h1",{className:"hero",children:"Pesquisa"}),s.jsx(a,{empresa:e})]})}export{n as default};

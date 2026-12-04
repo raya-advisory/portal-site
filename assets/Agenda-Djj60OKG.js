@@ -1,0 +1,1 @@
+import{j as r}from"./index-25_xB52J.js";import{P as o}from"./PainelAgenda-BcbbT5Te.js";import"./Controles-CRK4Wnxq.js";import"./Pecas-CkuauZ9K.js";import"./admin-D-e6VIkI.js";import"./useDash-DTdc_Akc.js";function n(){return r.jsx(o,{parceiro:!0})}export{n as default};

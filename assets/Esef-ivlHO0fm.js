@@ -1,0 +1,1 @@
+import{u as o,j as e}from"./index-25_xB52J.js";import{P as s}from"./PainelEsef-DwiL0v_I.js";import"./admin-D-e6VIkI.js";import"./relatorio-DiK9N0Fh.js";import"./useDash-DTdc_Akc.js";import"./Controles-CRK4Wnxq.js";function u(){const{perfil:r}=o();return e.jsx(s,{empresa:r.empresa_id,titulo:"Dashboard ESEF",rotaRelatorio:"/empresa/relatorio"})}export{u as default};
