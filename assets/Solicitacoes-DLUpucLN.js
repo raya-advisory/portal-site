@@ -1,0 +1,1 @@
+import{j as o}from"./index-BScYve8l.js";import{S as r}from"./PainelSolicitacoes-5mO81Mgj.js";import"./Controles-BhcTTbZQ.js";import"./Pecas-DNdfBN88.js";import"./admin-D-e6VIkI.js";import"./useDash-ByZJzAkq.js";function e(){return o.jsx(r,{})}export{e as default};

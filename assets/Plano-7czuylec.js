@@ -1,0 +1,1 @@
+import{j as r,u as a}from"./index-BScYve8l.js";import{a as e}from"./PainelAcoes-OZlq1DiW.js";import"./Controles-BhcTTbZQ.js";import"./useDash-ByZJzAkq.js";import"./acoes-DuWtTaRA.js";function i(){return r.jsx(e,{empresa:a().perfil.empresa_id})}export{i as default};
